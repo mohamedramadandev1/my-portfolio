@@ -1,0 +1,98 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "about": "نبذة عني",
+    "projects": "المشاريع",
+    "contact": "تواصل معي"
+  },
+  "hero": {
+    "welcome": "مرحباً بك في مساحتي الرقمية!",
+    "name": "محمد رمضان",
+    "title": "مطور React",
+    "description": "أنا محمد رمضان، مطور React ببني تجارب ويب سريعة وأنيقة وحديثة.",
+    "downloadCV": "تحميل السيرة الذاتية",
+    "contactMe": "تواصل معي",
+    "scroll": "مرر"
+  },
+  "about": {
+    "title": "نبذة عني",
+    "description": "أنا مطور React شغوف متخصص في بناء تطبيقات ويب حديثة وقابلة للتوسع. أتخصص في إنشاء واجهات مستخدم بديهية وتجارب مستخدم سلسة باستخدام أحدث التقنيات.",
+    "skills": "المهارات",
+    "skillList": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "Bootstrap",
+      "SASS",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Next.js"
+    ],
+    "whyChooseMe": "لماذا تختارني؟",
+    "whyChooseMeDescription": "أجلب مزيجاً فريداً من الخبرة التقنية وحل المشاكل الإبداعي والاهتمام بالتفاصيل لكل مشروع. هدفي هو تقديم حلول لا تلبي متطلباتك فحسب، بل تتجاوز توقعاتك.",
+    "technicalExpertise": "الخبرة التقنية",
+    "technicalExpertiseDescription": "مع سنوات من الخبرة في تطوير الويب الحديث، أتخصص في إنشاء تطبيقات قابلة للتوسع وقابلة للصيانة وعالية الأداء توفر تجارب مستخدم استثنائية.",
+    "stats": {
+      "projects": "مشروع مكتمل",
+      "experience": "سنة خبرة",
+      "technologies": "تقنية متقنة"
+    }
+  },
+  "projects": {
+    "title": "المشاريع المميزة",
+    "viewCode": "عرض الكود",
+    "liveDemo": "عرض مباشر",
+    "viewMoreProjects": "عرض المزيد من المشاريع",
+    "items": [
+      {
+        "title": "منصة التجارة الإلكترونية",
+        "description": "تطبيق تجارة إلكترونية كامل المكدس مبني بـ React و TypeScript وتقنيات الويب الحديثة.",
+        "tech": ["React", "TypeScript", "Tailwind CSS", "Node.js"],
+        "image": "/api/placeholder/400/300"
+      },
+      {
+        "title": "تطبيق إدارة المهام",
+        "description": "تطبيق إدارة مهام تعاوني مع تحديثات فورية وميزات التعاون الجماعي.",
+        "tech": ["React", "TypeScript", "Firebase", "Material-UI"],
+        "image": "/api/placeholder/400/300"
+      },
+      {
+        "title": "لوحة معلومات الطقس",
+        "description": "لوحة معلومات طقس متجاوبة مع توقعات مبنية على الموقع ومخططات تفاعلية.",
+        "tech": ["React", "TypeScript", "Chart.js", "OpenWeather API"],
+        "image": "/api/placeholder/400/300"
+      }
+    ]
+  },
+  "contact": {
+    "title": "تواصل معي",
+    "subtitle": "دعنا نعمل معاً لتحويل أفكارك إلى واقع",
+    "getInTouch": "تواصل معي",
+    "followMe": "تابعني",
+    "availableForWork": "متاح للعمل",
+    "availableDescription": "أنا متاح حالياً لمشاريع العمل الحر وفرص العمل بدوام كامل.",
+    "form": {
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "message": "الرسالة",
+      "send": "إرسال الرسالة",
+      "sending": "جاري الإرسال...",
+      "success": "تم إرسال الرسالة بنجاح!",
+      "error": "فشل في إرسال الرسالة. يرجى المحاولة مرة أخرى."
+    },
+    "social": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "gmail": "Gmail",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 محمد رمضان. جميع الحقوق محفوظة.",
+    "builtWith": "مبني بـ React و TypeScript و Tailwind CSS",
+    "followMe": "تابعني",
+    "controls": "التحكم"
+  }
+}

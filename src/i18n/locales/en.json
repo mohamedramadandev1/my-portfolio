@@ -1,0 +1,98 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "welcome": "Welcome to my Portfolio!",
+    "name": "Mohamed Ramadan",
+    "title": "React Developer",
+    "description": "I'm Mohamed Ramadan, a React Developer who builds fast, elegant, and modern web experiences.",
+    "downloadCV": "Download CV",
+    "contactMe": "Contact Me",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I'm a passionate React Developer with expertise in building modern, scalable web applications. I specialize in creating intuitive user interfaces and seamless user experiences using cutting-edge technologies.",
+    "skills": "Skills",
+    "skillList": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "Bootstrap",
+      "SASS",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Next.js"
+    ],
+    "whyChooseMe": "Why Choose Me?",
+    "whyChooseMeDescription": "I bring a unique combination of technical expertise, creative problem-solving, and attention to detail to every project. My goal is to deliver solutions that not only meet your requirements but exceed your expectations.",
+    "technicalExpertise": "Technical Expertise",
+    "technicalExpertiseDescription": "With years of experience in modern web development, I specialize in creating scalable, maintainable, and performant applications that provide exceptional user experiences.",
+    "stats": {
+      "projects": "Projects Completed",
+      "experience": "Years Experience",
+      "technologies": "Technologies Mastered"
+    }
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "viewCode": "View Code",
+    "liveDemo": "Live Demo",
+    "viewMoreProjects": "View More Projects",
+    "items": [
+      {
+        "title": "E-Commerce Platform",
+        "description": "A full-stack e-commerce application built with React, TypeScript, and modern web technologies.",
+        "tech": ["React", "TypeScript", "Tailwind CSS", "Node.js"],
+        "image": "/api/placeholder/400/300"
+      },
+      {
+        "title": "Task Management App",
+        "description": "A collaborative task management application with real-time updates and team collaboration features.",
+        "tech": ["React", "TypeScript", "Firebase", "Material-UI"],
+        "image": "/api/placeholder/400/300"
+      },
+      {
+        "title": "Weather Dashboard",
+        "description": "A responsive weather dashboard with location-based forecasts and interactive charts.",
+        "tech": ["React", "TypeScript", "Chart.js", "OpenWeather API"],
+        "image": "/api/placeholder/400/300"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's work together to bring your ideas to life",
+    "getInTouch": "Get In Touch",
+    "followMe": "Follow Me",
+    "availableForWork": "Available for work",
+    "availableDescription": "I'm currently available for freelance projects and full-time opportunities.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Failed to send message. Please try again."
+    },
+    "social": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "gmail": "Gmail",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Mohamed Ramadan. All rights reserved.",
+    "builtWith": "Built with React, TypeScript & Tailwind CSS",
+    "followMe": "Follow Me",
+    "controls": "Controls"
+  }
+}
